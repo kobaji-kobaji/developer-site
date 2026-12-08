@@ -1,0 +1,58 @@
+{
+  "apps": [
+    {
+      "id": "jp.kouji.hetasupo",
+      "name": "おばあちゃんの運動会",
+      "description": "",
+      "availability": "available",
+      "sortOrder": 10,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f9/e7/0c/f9e70cdd-df39-f5e5-4c2e-fbda4fc58c95/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "appStoreURL": "https://apps.apple.com/jp/app/%E3%81%8A%E3%81%B0%E3%81%82%E3%81%A1%E3%82%83%E3%82%93%E3%81%AE%E9%81%8B%E5%8B%95%E4%BC%9A/id6829744653?uo=4"
+    },
+    {
+      "id": "jp.example.moneyflow",
+      "name": "お金の見取り図",
+      "description": "",
+      "availability": "available",
+      "sortOrder": 20,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8c/57/be/8c57bebd-7011-a01b-f9a1-f6b2ee2bfda9/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "appStoreURL": "https://apps.apple.com/jp/app/%E3%81%8A%E9%87%91%E3%81%AE%E8%A6%8B%E5%8F%96%E3%82%8A%E5%9B%B3/id6829427582?uo=4"
+    },
+    {
+      "id": "jp.local.probabilitysimulation",
+      "name": "確率シミュレーション",
+      "description": "",
+      "availability": "available",
+      "sortOrder": 30,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/89/a8/86/89a886ff-c3cd-8a70-e282-d3e63899fc71/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "appStoreURL": "https://apps.apple.com/jp/app/%E7%A2%BA%E7%8E%87%E3%82%B7%E3%83%9F%E3%83%A5%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3/id6829443854?uo=4"
+    },
+    {
+      "id": "jp.koba.SmartphoneLock",
+      "name": "SmartphoneLock",
+      "description": "",
+      "availability": "available",
+      "sortOrder": 40,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/70/f7/4a70f74b-92d9-fe59-f758-05e0ee8a8cd9/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "appStoreURL": "https://apps.apple.com/jp/app/smartphonelock/id6825789308?uo=4"
+    },
+    {
+      "id": "jp.koba.dondonfueru",
+      "name": "どんどん増える！",
+      "description": "",
+      "availability": "available",
+      "sortOrder": 50,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ee/59/e5/ee59e5d0-7279-1bf6-c09d-7034862b4cac/AppIcon-0-0-1x_U007ephone-0-1-P3-85-220.png/512x512bb.jpg",
+      "appStoreURL": "https://apps.apple.com/jp/app/%E3%81%A9%E3%82%93%E3%81%A9%E3%82%93%E5%A2%97%E3%81%88%E3%82%8B/id6822583483?uo=4"
+    },
+    {
+      "id": "jp.kobaji.wasurezu",
+      "name": "忘れないためのアプリ",
+      "description": "",
+      "availability": "available",
+      "sortOrder": 60,
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/43/81/7b/43817b38-e8e9-e6c1-b49b-f9cc02ba3266/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "appStoreURL": "https://apps.apple.com/jp/app/%E5%BF%98%E3%82%8C%E3%81%AA%E3%81%84%E3%81%9F%E3%82%81%E3%81%AE%E3%82%A2%E3%83%97%E3%83%AA/id6836794870?uo=4"
+    }
+  ]
+}
